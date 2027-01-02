@@ -5,7 +5,6 @@ from langchain_core.output_parsers import StrOutputParser
 
 load_dotenv()
 
-
 model = ChatOpenAI()
 
 # 1st prompt -> detailed report
